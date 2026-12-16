@@ -1,0 +1,79 @@
+COMIDA - PROYECTO BASE EP3
+==========================
+
+Ejecución: clase cl.duoc.comida.Launcher (o mvn javafx:run).
+Mientras no asignes tu implementación de ComidaDAO, la ventana se abre
+y el área de mensajes indica que aún no hay una implementación asignada.
+
+
+ESTRUCTURA
+----------
+cl.duoc.comida
+  Launcher, App              Inicio de la aplicación (no modificar).
+  model/                     Comida, Completo, Hamburguesa, ConExtra
+                             (no modificar).
+  dao/                       ComidaDAO y PersistenciaException
+                             (no modificar).
+  conexion/ConexionBD        Datos de conexión: COMPLETAR.
+  controller/MainController  Controlador de la ventana: asignar el DAO
+                             (marca "EP3"); no modificar el resto.
+resources/cl/duoc/comida/view
+  main-view.fxml             Ventana principal (no modificar).
+pom.xml                      Agregar el conector JDBC (marca "EP3").
+scripts/                     comida_mysql.sql y comida_oracle.sql:
+                             ejecuta el de tu motor (no modificar).
+
+
+MODELO
+------
+Comida (abstracta)
+  int getId() / void setId(int id)               0 mientras no está almacenada.
+  String getNombre() / setNombre(String)         No nulo ni vacío.
+  double getPrecioBase() / setPrecioBase(double) Mayor o igual a 1.
+  String getTipo()                               "Completo" o "Hamburguesa".
+  double calcularCostoVenta()                    Costo de venta, en pesos.
+  Los set lanzan IllegalArgumentException con un mensaje si el dato es inválido.
+
+Completo extends Comida implements ConExtra
+  Completo(String nombre, double precioBase, String tipoPan,
+           int cantidadSalchichas, boolean conPalta)
+  String getTipoPan() / setTipoPan(String)       No nulo ni vacío.
+  int getCantidadSalchichas() / setCantidadSalchichas(int)
+                                                 Entre 1 y 3.
+  boolean isConExtra() / setConExtra(boolean)    Con palta si true.
+  Costo: precio base + $800 por cada salchicha;
+         +$500 si lleva palta (extra).
+
+Hamburguesa extends Comida implements ConExtra
+  Hamburguesa(String nombre, double precioBase, String tipoCarne,
+              int cantidadMedallones, boolean conQueso)
+  String getTipoCarne() / setTipoCarne(String)   No nulo ni vacío.
+  int getCantidadMedallones() / setCantidadMedallones(int)
+                                                 Entre 1 y 3.
+  boolean isConExtra() / setConExtra(boolean)    Con queso si true.
+  Costo: precio base + $1.200 por cada medallón;
+         +$700 si lleva queso (extra).
+
+ConExtra (interfaz)
+  boolean isConExtra()
+  void setConExtra(boolean)
+
+
+ACCESO A DATOS
+--------------
+ComidaDAO (interfaz)
+  List<Comida> obtenerTodos()   Todas las comidas, cada una como Completo
+                                o Hamburguesa, con todos sus datos y su id.
+  void insertar(Comida c)       Guarda una comida nueva (el id lo genera la BD).
+  void actualizar(Comida c)     Modifica la comida con el mismo id.
+  void eliminar(int id)         Elimina la comida con ese id.
+  Todas lanzan PersistenciaException si la operación no puede completarse.
+
+PersistenciaException(String mensaje)
+PersistenciaException(String mensaje, Throwable causa)
+  La ventana muestra getMessage() en el área de mensajes.
+
+ConexionBD
+  static Connection getConnection() throws SQLException
+  Entrega una conexión abierta con los datos URL, USUARIO y CLAVE.
+  Quien la utiliza debe cerrarla.

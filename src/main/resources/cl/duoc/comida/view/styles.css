@@ -1,0 +1,76 @@
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #eceff1;
+}
+
+.label {
+    -fx-text-fill: #37474f;
+}
+
+.text-field,
+.combo-box {
+    -fx-background-color: #fafbfc;
+    -fx-border-color: #cfd8dc;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+}
+
+.text-field:focused,
+.combo-box:focused {
+    -fx-border-color: #78909c;
+}
+
+.button {
+    -fx-background-color: #cfd8dc;
+    -fx-border-color: #b0bec5;
+    -fx-text-fill: #263238;
+    -fx-background-radius: 3;
+    -fx-border-radius: 3;
+    -fx-padding: 5 12 5 12;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #b0bec5;
+}
+
+.btn-primario {
+    -fx-background-color: #78909c;
+    -fx-border-color: #607d8b;
+    -fx-text-fill: white;
+}
+
+.btn-primario:hover {
+    -fx-background-color: #607d8b;
+}
+
+.btn-peligro {
+    -fx-background-color: #ef9a9a;
+    -fx-border-color: #e57373;
+    -fx-text-fill: #b71c1c;
+}
+
+.btn-peligro:hover {
+    -fx-background-color: #e57373;
+}
+
+.table-view {
+    -fx-background-color: #fafbfc;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #b0bec5;
+}
+
+.estado-disponible {
+    -fx-background-color: #c8e6c9;
+}
+
+.estado-preparacion {
+    -fx-background-color: #fff9c4;
+}
+
+.estado-agotado {
+    -fx-background-color: #ffcdd2;
+}
