@@ -67,18 +67,6 @@ public abstract class Comida {
         this.precioBase = precioBase;
     }
 
-    public void setPrecioBase(String textoPrecio) {
-        if (textoPrecio == null || textoPrecio.isBlank()) {
-            throw new IllegalArgumentException("El precio base no puede estar vacío.");
-        }
-        try {
-            double valor = Double.parseDouble(textoPrecio.trim().replace(',', '.'));
-            setPrecioBase(valor);
-        } catch (NumberFormatException e) {
-            throw new IllegalArgumentException("El precio base debe ser un número válido.");
-        }
-    }
-
     public String getEstado() {
         return estado;
     }
