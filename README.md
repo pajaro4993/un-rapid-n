@@ -44,3 +44,7 @@ cat << 'EOF' >> README.md
 - Gestión de categorías y tipos de comida.
 - Administración del menú (precios base, ingredientes, extras y tomate).
 - Control de estado de los productos y cálculo de pedidos.
+
+## Autores
+- **pajaro4993** - Desarrollo principal
+- **montaldoignaciobug-droid (Ignacio)** - Colaborador y normalización del MER
