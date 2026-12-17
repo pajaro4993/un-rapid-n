@@ -16,3 +16,9 @@ Este repositorio contiene la solución completa orientada a objetos, incluyendo 
 El diseño de la base de datos normalizado se encuentra documentado en la siguiente imagen:
 
 ![Modelo Entidad-Relación](MER_Un_Rapidin.png)
+
+## Estructura del Proyecto
+- `src/main/`: Código fuente de la aplicación en Java.
+- `scripts/`: Scripts SQL de creación y población de la base de datos.
+- `MER_Un_Rapidin.png`: Diagrama del Modelo Entidad-Relación.
+- `pom.xml`: Archivo de configuración de dependencias de Maven.
