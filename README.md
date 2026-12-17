@@ -28,3 +28,19 @@ El diseño de la base de datos normalizado se encuentra documentado en la siguie
 - **Apache Maven** para la gestión de dependencias
 - **Git** para control de versiones
 - Motor de base de datos compatible con los scripts entregados
+
+## Instalación y Ejecución
+1. Clonar el repositorio:
+   ```bash
+   git clone https://github.com/pajaro4993/un-rapid-n.git
+
+mvn clean compile
+
+#### Commit 8: Funcionalidades principales
+```bash
+cat << 'EOF' >> README.md
+
+## Funcionalidades Principales
+- Gestión de categorías y tipos de comida.
+- Administración del menú (precios base, ingredientes, extras y tomate).
+- Control de estado de los productos y cálculo de pedidos.
