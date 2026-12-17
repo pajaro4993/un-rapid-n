@@ -4,3 +4,10 @@ Sistema de gestión de pedidos y menú de comida rápida desarrollado como Exame
 
 ## Contexto del Proyecto
 Este repositorio contiene la solución completa orientada a objetos, incluyendo los scripts de base de datos, el modelo entidad-relación normalizado y el código fuente en Java.
+
+## Tabla de Contenidos
+- [Modelo de Datos (MER)](#modelo-de-datos-mer)
+- [Estructura del Proyecto](#estructura-del-proyecto)
+- [Requisitos](#requisitos)
+- [Instalación y Ejecución](#instalación-y-ejecución)
+- [Autores](#autores)
