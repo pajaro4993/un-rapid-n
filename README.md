@@ -11,3 +11,8 @@ Este repositorio contiene la solución completa orientada a objetos, incluyendo 
 - [Requisitos](#requisitos)
 - [Instalación y Ejecución](#instalación-y-ejecución)
 - [Autores](#autores)
+
+## Modelo de Datos (MER)
+El diseño de la base de datos normalizado se encuentra documentado en la siguiente imagen:
+
+![Modelo Entidad-Relación](MER_Un_Rapidin.png)
