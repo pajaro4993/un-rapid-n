@@ -22,3 +22,9 @@ El diseño de la base de datos normalizado se encuentra documentado en la siguie
 - `scripts/`: Scripts SQL de creación y población de la base de datos.
 - `MER_Un_Rapidin.png`: Diagrama del Modelo Entidad-Relación.
 - `pom.xml`: Archivo de configuración de dependencias de Maven.
+
+## Requisitos
+- **Java JDK** (versión 11 o superior)
+- **Apache Maven** para la gestión de dependencias
+- **Git** para control de versiones
+- Motor de base de datos compatible con los scripts entregados
