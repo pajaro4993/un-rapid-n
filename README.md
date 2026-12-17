@@ -48,3 +48,6 @@ cat << 'EOF' >> README.md
 ## Autores
 - **pajaro4993** - Desarrollo principal
 - **montaldoignaciobug-droid (Ignacio)** - Colaborador y normalización del MER
+
+---
+*Proyecto desarrollado para fines académicos - Examen Transversal Duoc UC.*
